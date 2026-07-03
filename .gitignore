@@ -1,0 +1,19 @@
+# 의존성
+node_modules
+
+# 빌드 산출물 (정적 배포는 CI 또는 로컬 npm run build 로 재생성)
+dist
+dist-ssr
+
+# 로그
+*.log
+npm-debug.log*
+
+# OS / 에디터
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# 임시 작업 폴더
+scratch
